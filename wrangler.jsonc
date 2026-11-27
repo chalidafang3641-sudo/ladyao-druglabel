@@ -1,0 +1,12 @@
+{
+  "name": "ladyao-shortlink",
+  "main": "src/index.js",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ladyao-shortlinks",
+      "database_id": "72bb5f9c-6b71-44ca-9fd4-4c3299e5dc31"
+    }
+  ]
+}
